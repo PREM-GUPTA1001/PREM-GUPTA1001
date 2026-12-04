@@ -80,8 +80,8 @@
 <p align="center">
 
 <img
-  src="https://raw.githubusercontent.com/PREM-GUPTA8851/PREM-GUPTA8851/main/github-contribution-card.png?v=2"
-  alt="PREM-GUPTA8851 GitHub Contribution Activity"
+  src="https://raw.githubusercontent.com/PREM-GUPTA1001/PREM-GUPTA1001/main/github-contribution-card.png?v=2"
+  alt="PREM-GUPTA1001 GitHub Contribution Activity"
   width="820"
 />
 
@@ -93,7 +93,7 @@
 <div align="center">
 
 <img
-  src="https://streak-stats.demolab.com?user=PREM-GUPTA8851&theme=tokyonight&hide_border=true"
+  src="https://streak-stats.demolab.com?user=PREM-GUPTA1001&theme=tokyonight&hide_border=true"
   alt="GitHub Streak"
 />
 
@@ -120,7 +120,7 @@
 <p align="center">
 
 <img
-  src="https://leogitreadme.vercel.app/api/trophy?username=PREM-GUPTA8851&theme=tokyonight"
+  src="https://leogitreadme.vercel.app/api/trophy?username=PREM-GUPTA1001&theme=tokyonight"
   alt="GitHub Trophies"
 />
 
@@ -139,7 +139,7 @@
     />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/PREM-GUPTA8851">
+  <a href="https://github.com/PREM-GUPTA1001">
     <img
       src="https://skillicons.dev/icons?i=github"
       height="50"
