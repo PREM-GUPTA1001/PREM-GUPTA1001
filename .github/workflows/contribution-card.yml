@@ -42,7 +42,7 @@ jobs:
       - name: Generate contribution card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: PREM-GUPTA8851
+          USERNAME: PREM-GUPTA1001
 
         run: |
 
