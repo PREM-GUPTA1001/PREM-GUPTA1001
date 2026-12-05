@@ -1,3 +1,4 @@
+```yaml
 name: Update Profile Graphics
 
 on:
@@ -22,14 +23,14 @@ jobs:
       - name: Generate GitHub Trophy
         uses: soulteary/github-profile-trophy-action@v1.0.0
         with:
-          options: 'username=PREM-GUPTA8851&theme=onedark&no-frame=true&margin-w=10'
+          options: 'username=PREM-GUPTA1001&theme=onedark&no-frame=true&margin-w=10'
           path: profile/trophy.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Contribution Graph
         uses: Man0dya/Readme-Contribution-Graph-Generator@main
         with:
-          username: PREM-GUPTA8851
+          username: PREM-GUPTA1001
           output: profile/contribution-graph.svg
 
       - name: Commit generated files
@@ -39,3 +40,4 @@ jobs:
           git add profile/
           git diff --cached --quiet || git commit -m "Update profile graphics"
           git push
+```
